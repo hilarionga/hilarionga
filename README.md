@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 
 :pencil: **Content Creator**
 
-## Vias de Contacto
+## Contacto
 
 [hilarionga333@gmail.com](mailto:hilarionga333@gmail.com)
